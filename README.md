@@ -99,26 +99,3 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 
 This project is licensed under the MIT License.
 
-👨‍💻 Author
-
-MD RIFAT HOSSAIN
-Software Engineer
-
-
----
-
-## 🔥 What I improved (so you understand)
-- Added **badges**
-- Added **Project Status (Part 1 Completed)** ✅
-- Fixed formatting (your current one is hard to read on GitHub)
-- Improved section hierarchy
-- Made it look like a **real portfolio project**
-
----
-
-If you want next step, I’d strongly suggest:
-
-👉 :contentReference[oaicite:0]{index=0}  
-👉 :contentReference[oaicite:1]{index=1}  
-
-That’s what separates *student project* vs *professional GitHub repo*.
